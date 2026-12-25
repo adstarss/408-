@@ -1,0 +1,211 @@
+{
+  "main": {
+    "id": "e372d2c8a9e1c83d",
+    "type": "split",
+    "children": [
+      {
+        "id": "f65c896bf1372fcd",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4db2a6c404710755",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "操作系统/01-计算机系统概述.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "01-计算机系统概述"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "98e89f362434b309",
+    "type": "split",
+    "children": [
+      {
+        "id": "3152c77096c93a1f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b7733c3ccf86249b",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "e87a60fb16947fd9",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "47af4c08b491a5a8",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "c265bbe812490d9b",
+    "type": "split",
+    "children": [
+      {
+        "id": "9685903899cfdcfe",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b9efde4785e7b455",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "操作系统/01-计算机系统概述.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "01-计算机系统概述 的反向链接列表"
+            }
+          },
+          {
+            "id": "ecfc876318e09b77",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "be0b2b06cbb338d9",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "f5dc36753a05bee7",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "613f2afb89c794bc",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:创建新数据库": false
+    }
+  },
+  "active": "4db2a6c404710755",
+  "lastOpenFiles": [
+    "操作系统/00-操作系统总览.md",
+    "操作系统/01-计算机系统概述.md",
+    "操作系统/03-处理机调度.md",
+    "操作系统/10-IO管理.md",
+    "操作系统/04-进程同步与互斥.md",
+    "操作系统/02-进程与线程.md",
+    "操作系统/操作系统.md",
+    "操作系统/操作系统小总结.md",
+    "操作系统/09-磁盘管理.md",
+    "操作系统/07-虚拟内存管理.md",
+    "操作系统/05-死锁.md",
+    "操作系统/00-操作系统总览.md.tmp.956.09816336239e",
+    "欢迎.md",
+    "操作系统/img/image-20210819085404015.png",
+    "操作系统/img/image-20210819085336760.png",
+    "操作系统/img/image-20210819085213488.png",
+    "操作系统/img/image-20210818100928063.png",
+    "操作系统/img/image-20210818095638474.png",
+    "操作系统/img/image-20210818093128319.png",
+    "操作系统/img/image-20210818093121658.png",
+    "操作系统/img/image-20210818093113140.png",
+    "操作系统/img/image-20210818092506804.png",
+    "操作系统/img/image-20210816094741269.png",
+    "操作系统/img",
+    "操作系统"
+  ]
+}

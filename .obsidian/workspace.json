@@ -1,0 +1,226 @@
+{
+  "main": {
+    "id": "78df5a682ee053f0",
+    "type": "split",
+    "children": [
+      {
+        "id": "d72889523d424da4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1fe6a68ba83f4094",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "数据结构/Beok强化课/BOK-08-排序.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "BOK-08-排序"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "1e1748991f8a314d",
+    "type": "split",
+    "children": [
+      {
+        "id": "ce2fafe4c69bee1d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "44ce517d3b9a947d",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "b6f4d547f96ddcaa",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "d550e1d6f23066d0",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "be5f86f1bb034df3",
+    "type": "split",
+    "children": [
+      {
+        "id": "414fa69b903bb9a1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "89c6ab9679bcb37f",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "计算机组成原理/02-数据的表示和运算.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "02-数据的表示和运算 的反向链接列表"
+            }
+          },
+          {
+            "id": "2f4fadc8517d540f",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "计算机组成原理/02-数据的表示和运算.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "02-数据的表示和运算 的出链列表"
+            }
+          },
+          {
+            "id": "c00609c408964a54",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "c142130b56116540",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "7e95f9b04cf94642",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "计算机组成原理/02-数据的表示和运算.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "02-数据的表示和运算 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:创建新数据库": false
+    }
+  },
+  "active": "1fe6a68ba83f4094",
+  "lastOpenFiles": [
+    "数据结构/Beok强化课/BOK-07-查找.md",
+    "数据结构/Beok强化课/BOK-05-树与二叉树.md",
+    "数据结构/Beok强化课/BOK-06-图.md",
+    "数据结构/Beok强化课/BOK-04-串.md",
+    "数据结构/Beok强化课/BOK-03-栈队列和数组.md",
+    "数据结构/Beok强化课/BOK-00-总览.md",
+    "数据结构/Beok强化课/BOK-08-排序.md",
+    "数据结构/Beok强化课/BOK-02-线性表.md",
+    "数据结构/05-树与二叉树.md",
+    "数据结构/04-串.md",
+    "数据结构/03-栈队列和数组.md",
+    "数据结构/02-线性表.md",
+    "数据结构/01-绪论.md",
+    "数据结构/08-排序.md",
+    "数据结构/img/beok_ch05_124.png",
+    "数据结构/img/beok_ch06_81.png",
+    "数据结构/img/beok_ch05_117.png",
+    "数据结构/img/beok_ch05_100.png",
+    "数据结构/img/beok_ch06_84.png",
+    "数据结构/img/beok_ch03_132.png",
+    "数据结构/img/beok_ch05_105.png",
+    "数据结构/img/beok_ch03_131.png",
+    "数据结构/img/beok_ch08_11.png",
+    "数据结构/img/beok_ch08_04.png",
+    "数据结构/07-查找.md",
+    "数据结构/06-图.md",
+    "计算机组成原理/06-总线.md",
+    "操作系统/操作系统/08-文件管理.md",
+    "操作系统/操作系统/07-虚拟内存管理.md",
+    "计算机组成原理/02b-浮点数与数据存储.md",
+    "计算机网络/02-物理层.md",
+    "计算机网络/00-计算机网络总览.md",
+    "操作系统/操作系统/00-操作系统总览.md",
+    "数据结构/00-数据结构总览.md",
+    "计算机组成原理/01-计算机系统概述.md",
+    "计算机组成原理/02-数据的表示和运算.md",
+    "img"
+  ]
+}
